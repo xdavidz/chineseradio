@@ -57,20 +57,4 @@ We may update this Privacy Policy from time to time. The new version will be pos
 ## 14. App Store “App Privacy” labels
 The data types and practices disclosed for Chinese Radio in **App Store Connect → App Privacy** are intended to match this policy. If you notice a conflict, the **more protective** description should govern and you should notify us so we can correct the disclosure.
 ---
-*This document is provided as a practical privacy notice for a small audio streaming app. It is not personalized legal advice. If your App gains sign‑in, analytics, ads, uploads, or new permissions, update this file and your App Store privacy answers before shipping.*
-Added a full, App-Store–ready privacy.md at the root of your localsocial repo:
-
-/Users/davidzha/localsocial/privacy.md
-
-It is written for Chinese Radio: streaming + background audio, no account, no ads/analytics SDKs, no location, third‑party stream hosts, Apple/App Store, children’s privacy, retention, CA/EU summaries, and a note to keep App Privacy in sync.
-
-What you should do
-Edit Section 1 — Replace privacy@example.com with an email you actually read (or remove that line and rely only on GitHub issues).
-Match App Store Connect — In App Privacy, your answers should align with this doc (especially “data not collected” vs any diagnostics you declare).
-Publish on GitHub — Commit and push privacy.md to xdavidz/chineseradio, then use this URL in App Privacy → Privacy Policy URL:
-https://github.com/xdavidz/chineseradio/blob/main/privacy.md
-The filename is privacy.md (not private.md). If you already created private.md on GitHub, either delete it or copy this content into privacy.md on main and use the privacy.md link above.
-
-If you later add sign-in, analytics, push, or ads, update privacy.md and App Privacy before each release.
-
 
